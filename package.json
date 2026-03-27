@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "test": "node --test --experimental-strip-types \"src/app/(frontend)/buggyUtils.test.ts\"",
     "lint": "eslint",
     "smoke:test": "node scripts/smoke-test.mjs",
     "predev": "pnpm run typegen",

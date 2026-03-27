@@ -5,5 +5,5 @@ type UserProfile = {
 export function getUppercaseNickname(profile?: UserProfile) {
   const nickname = profile?.nickname
 
-  return nickname!.toUpperCase()
+  return nickname?.toUpperCase()
 }
