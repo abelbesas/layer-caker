@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 
-import { getUppercaseNickname } from "./buggyUtils"
+import { getUppercaseNickname } from "./buggyUtils.ts"
 
 test("returns undefined when the profile is missing", () => {
   assert.equal(getUppercaseNickname(), undefined)
